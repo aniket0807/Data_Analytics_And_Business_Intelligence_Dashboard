@@ -56,7 +56,7 @@ export default function Sidebar({ darkMode, onToggleDark }) {
             />
           </span>
         </button>
-        <p className="text-[10px] text-white/30 px-3 pt-3">Built by Aishi · Codec Technologies internship</p>
+        <p className="text-[10px] text-white/30 px-3 pt-3">Built by Kritika · Codec Technologies internship</p>
       </div>
     </aside>
   );
